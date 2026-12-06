@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 470" width="520" height="470" font-family="Vazirmatn, Tahoma, sans-serif" role="img" aria-label="زنجیره‌ی اثر سرمایه‌گذاری هوش مصنوعی">
+<rect width="520" height="470" fill="#ffffff"/>
+<text x="260" y="34" text-anchor="middle" direction="rtl" font-size="20" font-weight="bold" fill="#14213d">از مرکز داده تا سود و زیان شما</text>
+<rect x="90" y="60" width="340" height="70" rx="10" fill="#14213d"/>
+<text x="260" y="90" text-anchor="middle" direction="rtl" font-size="18" font-weight="bold" fill="#ffffff">سرمایه‌گذاری سنگین</text>
+<text x="260" y="115" text-anchor="middle" direction="rtl" font-size="14" fill="#ffffff">مرکز داده، تراشه و برق</text>
+<path d="M260 133 v20 m-7 -8 l7 8 l7 -8" stroke="#555555" stroke-width="3" fill="none"/>
+<rect x="90" y="163" width="340" height="70" rx="10" fill="#14213d"/>
+<text x="260" y="193" text-anchor="middle" direction="rtl" font-size="18" font-weight="bold" fill="#ffffff">انتظار بازده</text>
+<text x="260" y="218" text-anchor="middle" direction="rtl" font-size="14" fill="#ffffff">سود عملیاتی تازه در هر سال</text>
+<path d="M260 236 v20 m-7 -8 l7 8 l7 -8" stroke="#555555" stroke-width="3" fill="none"/>
+<rect x="90" y="266" width="340" height="70" rx="10" fill="#14213d"/>
+<text x="260" y="296" text-anchor="middle" direction="rtl" font-size="18" font-weight="bold" fill="#ffffff">فروش سازمانی</text>
+<text x="260" y="321" text-anchor="middle" direction="rtl" font-size="14" fill="#ffffff">اشتراک و مصرف توکن</text>
+<path d="M260 339 v20 m-7 -8 l7 8 l7 -8" stroke="#555555" stroke-width="3" fill="none"/>
+<rect x="90" y="369" width="340" height="70" rx="10" fill="#1b7f5c"/>
+<text x="260" y="399" text-anchor="middle" direction="rtl" font-size="18" font-weight="bold" fill="#ffffff">سود و زیان شما</text>
+<text x="260" y="424" text-anchor="middle" direction="rtl" font-size="14" fill="#ffffff">ساختار هزینه‌ی جدید</text>
+</svg>
